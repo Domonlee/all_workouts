@@ -18606,5 +18606,37 @@
 "elevation_gain": 11.0,
 "source": "Garmin Connect",
 "streak": 1
+},
+{
+"run_id": 1796432867000,
+"name": "\u897f\u5b89\u5e02 \u8dd1\u6b65",
+"distance": 722.7095135712652,
+"moving_time": "0:05:03",
+"type": "Run",
+"start_date": "2026-12-05 01:07:47",
+"start_date_local": "2026-12-05 09:07:47",
+"location_country": "\u6731\u96c0\u5357\u8def\u8f85\u8def, \u675c\u57ce\u8857\u9053, \u96c1\u5854\u533a, \u897f\u5b89\u5e02, \u9655\u897f\u7701, 710062, \u4e2d\u56fd",
+"summary_polyline": "_`soEgh{wSwb@c@iAgBXc@",
+"average_heartrate": 144.0,
+"average_speed": 2.385179912776453,
+"elevation_gain": 0.0,
+"source": "Garmin Connect",
+"streak": 1
+},
+{
+"run_id": 1796437550000,
+"name": "\u897f\u5b89\u5e02 \u8dd1\u6b65",
+"distance": 977.0481681783626,
+"moving_time": "0:07:32",
+"type": "Run",
+"start_date": "2026-12-05 02:25:50",
+"start_date_local": "2026-12-05 10:25:50",
+"location_country": "\u4e09\u68ee\u5bb6\u5c45\u5efa\u6750\u57ce(\u957f\u5b89\u5357\u8def\u5e97), 18, \u957f\u5b89\u5357\u8def, \u675c\u57ce\u8857\u9053, \u96c1\u5854\u533a, \u897f\u5b89\u5e02, \u9655\u897f\u7701, 710000, \u4e2d\u56fd",
+"summary_polyline": "{_toEcw{wSW@L|Db@KZb@f@xFnIWnMb@`Nq@",
+"average_heartrate": 117.0,
+"average_speed": 2.16161099154505,
+"elevation_gain": 12.0,
+"source": "Garmin Connect",
+"streak": 1
 }
 ]
